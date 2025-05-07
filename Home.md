@@ -2,7 +2,7 @@ Wiki
 ## Welcome to the PGX wiki!
 
 In here, you can find definitions of PGX's functions and classes.
-Don't forget to write `import PGX`##  at the top of each PGX program.
+Don't forget to write `import PGX` at the top of each PGX program.
 Happy coding!
 
 ## Main loops.
